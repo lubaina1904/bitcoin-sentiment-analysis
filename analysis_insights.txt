@@ -1,0 +1,38 @@
+BITCOIN SENTIMENT & TRADER PERFORMANCE ANALYSIS
+KEY FINDINGS:
+
+1. Greed markets show better average PnL ($77.84 vs $50.05)
+2. This suggests momentum/trend-following strategies work better
+3. Win rate is notably higher in Greed markets (45.3% vs 41.5%)
+4. Trading activity is 210% higher during Fear markets
+5. Top traders prefer Fear markets (75,587 vs 21,092 trades)
+6. Greed markets have better risk/reward ratio (Profit Factor: 6.69)
+SUMMARY STATISTICS
+Total Trades Analyzed: 184,263
+Date Range: 2023-03-28 to 2025-02-19
+
+FEAR MARKETS:
+  - Trades: 133,871
+  - Total PnL: $6,699,925.19
+  - Avg PnL: $50.05
+  - Win Rate: 41.5%
+  - Profit Factor: 5.97
+
+GREED MARKETS:
+  - Trades: 43,251
+  - Total PnL: $3,366,582.03
+  - Avg PnL: $77.84
+  - Win Rate: 45.3%
+  - Profit Factor: 6.69
+
+NEUTRAL MARKETS:
+  - Trades: 7,141
+  - Total PnL: $158,742.38
+  - Avg PnL: $22.23
+  - Win Rate: 31.7%
+
+RECOMMENDATIONS
+1. Momentum strategies appear more profitable
+2. Follow the trend during greed periods
+3. Monitor sentiment shifts as entry/exit signals
+4. Study top trader behavior during preferred sentiment phases
